@@ -14,6 +14,12 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<style>
+.apptteul-policies { display: flex; width: 100%; box-sizing: border-box; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 3px 12px; padding: 9px 2px; margin-top: 8px; font: inherit; font-size: 13px; line-height: 1.55; color: inherit; }
+.apptteul-policies a { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.apptteul-policies a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+#panel1 .apptteul-policies { width: min(100%, calc(100vw - 32px)); align-self: start; }
+</style>
 </head>
 <body>
 <header>
@@ -53,7 +59,13 @@
         <div class="tip">✔ 그림자 없이 밝게 찍기</div>
       </div>
       <input type="file" id="fileInput" accept="image/*" hidden>
-    </div>
+    
+<div class="apptteul-policies" data-apptteul-footer="moving-drawings" role="navigation" aria-label="앱 운영 및 정책">
+    <span>© 2026 <a href="https://apptteul.vercel.app/" target="_blank" rel="noopener noreferrer">앱뜰</a>의 교육용 앱</span>
+    <a href="https://apptteul.vercel.app/policies/moving-drawings/privacy" target="_blank" rel="noopener noreferrer">개인정보 처리방침</a>
+    <a href="https://apptteul.vercel.app/policies/moving-drawings/terms" target="_blank" rel="noopener noreferrer">이용약관</a>
+  </div>
+</div>
   </section>
 
   <!-- 2단계: 오려내기 -->
@@ -145,7 +157,7 @@
   </section>
 </main>
 
-<a class="copyright" href="https://apptteul.vercel.app" target="_blank" rel="noopener">© 2026 앱뜰 · apptteul.vercel.app</a>
+
 <div id="toast"></div>
 <div id="busy"><div class="card"><div id="busyMsg">만드는 중...</div><div class="bar"><i id="busyBar"></i></div></div></div>
 
